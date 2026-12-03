@@ -37,14 +37,10 @@ packages = ["tech_calendar"]
 line-length = 120
 lint.select = ["F", "E", "W", "B", "I", "SIM", "UP", "N", "FURB"]
 
-[tool.pyrefly]
-project-includes = ["**/*"]
-project-excludes = ["**/*venv/**/*"]
-
 [dependency-groups]
 dev = [
     "bandit>=1.9.4",
-    "pyrefly>=1.2.0",
     "pytest>=9.1.1",
     "ruff>=0.16.2",
+    "ty>=1.1.0",
 ]
